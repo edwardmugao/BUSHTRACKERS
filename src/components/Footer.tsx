@@ -24,7 +24,8 @@ const Footer = () => {
           <div className="flex items-center gap-2 text-sm opacity-90">
             <span>Building Communities</span>
             <Heart className="h-4 w-4 fill-current" />
-            <span>Protecting Wildlife</span>
+            <span>Protecting Wildlife</span> <br />
+            <p>Dev By: (FalconX Dev's) EDWARD MUGAO</p>
           </div>
         </div>
       </div>
