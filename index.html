@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <!-- Fully responsive meta -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#1a202c" /> <!-- Adjust to your brand color -->
+
+    <title>Bushtrackers.com</title>
+
+    <!-- SEO Meta -->
+    <meta
+      name="description"
+      content="Bushtrackers Volleyball Team - Engaging local communities through volleyball while educating on wildlife conservation. A partnership between Kenya Born Free and Meru National Park."
+    />
+    <meta
+      name="keywords"
+      content="volleyball, Kenya, conservation, wildlife, Meru National Park, Born Free, community sports"
+    />
+    <meta name="author" content="Bushtrackers Volleyball Team" />
+
+    <!-- Open Graph (for social media sharing) -->
+    <meta property="og:title" content="Bushtrackers Volleyball Team | We Serve to Conserve" />
+    <meta
+      property="og:description"
+      content="Engaging local communities through volleyball while educating on wildlife conservation and management in Kenya."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta
+      property="og:image"
+      content="https://lovable.dev/opengraph-image-p98pqg.png"
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Bushtrackers Volleyball Team" />
+    <meta
+      name="twitter:description"
+      content="We Serve to Conserve - Volleyball meets wildlife conservation"
+    />
+    <meta
+      name="twitter:image"
+      content="https://lovable.dev/opengraph-image-p98pqg.png"
+    />
+
+    <!-- Favicon & Apple Icons -->
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- Optional: Add a simple offline page -->
+    <link rel="offline" href="/offline.html" />
+  </head>
+
+  <body class="bg-background text-foreground">
+    <div id="root"></div>
+
+    <!-- React/Vite entry point -->
+    <script type="module" src="/src/main.tsx"></script>
+
+    <!-- Register service worker for offline PWA support -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/service-worker.js')
+            .then(reg => console.log('SW registered: ', reg))
+            .catch(err => console.log('SW registration failed: ', err));
+        });
+      }
+    </script>
+  </body>
+</html>
